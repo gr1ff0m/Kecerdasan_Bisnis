@@ -1,0 +1,9 @@
+{
+  "name": "rental-etl",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "mysql2": "^3.9.2",
+    "pg": "^8.11.0"
+  }
+}
